@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Colourful Student Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffffff;
+        }
+
+        form {
+            width: 500px;
+            margin: 30px auto;
+            padding: 25px;
+            background-color: rgb(65, 197, 217);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        label {
+            display: inline-block;
+            width: 120px;
+            margin: 10px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input, select {
+            padding: 10px;
+            margin: 8px;
+            border: 2px solid #74b9ff;
+            border-radius: 8px;
+        }
+
+        input:focus, select:focus {
+            border-color: #6c5ce7;
+            outline: none;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            accent-color: #6c5ce7;
+        }
+
+        .submit {
+            display: block;
+            margin: 20px auto 0;
+            padding: 12px 30px;
+            background-color: #0a1dc8;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .submit:hover {
+            background-color: #4834d4;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🎓 Student Form</h1>
+
+    <form>
+
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name">
+        <br>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+        <br>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password">
+        <br>
+
+        <label>DOB:</label>
+        <input type="date">
+        <br>
+
+        <label>Courses:</label>
+        <input type="number" placeholder="Number of courses">
+        <br>
+
+        <label>Bill Receipt:</label>
+        <input type="file">
+        <br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br>
+
+        <label>Languages:</label>
+        <input type="checkbox"> Java
+        <input type="checkbox"> Python
+        <input type="checkbox"> C
+        <br>
+
+        <label>Department:</label>
+        <select>
+            <option>Select Department</option>
+            <option>IT</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+        </select>
+
+        <button type="submit" class="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
